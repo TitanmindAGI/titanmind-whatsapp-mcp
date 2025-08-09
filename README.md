@@ -2,6 +2,10 @@
 
 A WhatsApp marketing and messaging tool MCP (Model Control Protocol) service using [Titanmind](https://www.titanmind.so/). Handles free-form messages (24hr window) and template workflows automatically
 
+<a href="https://glama.ai/mcp/servers/@TitanmindAGI/titanmind-whatsapp-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@TitanmindAGI/titanmind-whatsapp-mcp/badge" alt="Titanmind WhatsApp MCP server" />
+</a>
+
 ## Overview
 
 This service provides all the WhatsApp marketing and messaging functionalities using Titanmind. Includes features like template creation and registration with all components header, body, CTAs.., template broadcast to phone numbers in bulk. Read and send messages in an active conversation.
